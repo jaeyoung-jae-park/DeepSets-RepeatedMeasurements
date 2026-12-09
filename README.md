@@ -14,8 +14,7 @@ RepeatedMeasurements/
 │   ├── cohort1_DiffWalk_exclude0last_dailyPA.csv
 │   ├── cohort1_DiffWalk_exclude0last_otherfeatures.csv
 │   ├── cohort2_LowFunction_exclude0last_dailyPA.csv
-│   ├── cohort2_LowFunction_exclude0last_otherfeatures.csv
-│   └── tmp
+│   └── cohort2_LowFunction_exclude0last_otherfeatures.csv
 ├── Creating_min_lev_raw.py
 ├── Method1_SimpleAggregation.R
 ├── Method2_VarianceAdjustedAggregation.R
@@ -46,7 +45,7 @@ Because raw minute-level files are large, they are not stored directly in the re
 * **NHANES 2011–2012:** https://wwwn.cdc.gov/nchs/nhanes/search/datapage.aspx?Component=Examination&CycleBeginYear=2011
 * **NHANES 2013–2014:** https://wwwn.cdc.gov/nchs/nhanes/search/datapage.aspx?Component=Examination&CycleBeginYear=2013
 
-Once downloaded, run `Creating_min_lev_raw.py` to prepare the raw minute-level dataset (`min_lev_raw`) before running the minute-level scripts.
+Once downloaded, run `Creating_min_lev_raw.py` to prepare the raw minute-level dataset (**min_lev_raw.pkl**) before running the minute-level scripts.
 
 ---
 
