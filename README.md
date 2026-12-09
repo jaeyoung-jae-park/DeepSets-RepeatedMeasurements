@@ -1,4 +1,4 @@
-# RepeatedMeasurements
+# DeepSets-RepeatedMeasurements
 
 Repository for repeated-measurements physical activity analyses across two cohorts, covering day-level aggregation/DeepSets methods and minute-level DeepSets models with attention and pooling mechanisms. 
 
