@@ -5,9 +5,9 @@ import os
 
 current_path = os.getcwd()
 
-pa_df = pd.read_csv(current_path + '/PA/data/paper1/cohort1_DiffWalk_exclude0last_dailyPA.csv')
-pa_df_cohort4 = pd.read_csv(current_path + '/PA/data/paper1/cohort1_DiffWalk_exclude0last_otherfeatures.csv')
-pa_min2_1 = pd.read_pickle(current_path + '/PA/data/paper1/min_lev_raw.pkl')
+pa_df = pd.read_csv(current_path + '~/cohort1_DiffWalk_exclude0last_dailyPA.csv')
+pa_df_cohort4 = pd.read_csv(current_path + '~/cohort1_DiffWalk_exclude0last_otherfeatures.csv')
+pa_min2_1 = pd.read_pickle(current_path + '~/min_lev_raw.pkl') # This should be downloaded from the NHANES website due to its file size. 
 
 pa_min2_std = pa_min2_1.copy()
 pa_min2_std.PAXMTSM = np.log(pa_min2_std.PAXMTSM)
@@ -261,4 +261,4 @@ dfs_to_summarize = [train_res, test_res] + [test_res_dict[i] for i in range(1, 7
 summary_df = pd.concat([df.agg(['mean', 'std'], axis=1) for df in dfs_to_summarize], axis=1)
 summary_df
 
-summary_df.to_csv(current_path + '/PA/res/paper1/Deepset_cohort1_min_hidden'+str(d_hidden)+'.csv')
+summary_df.to_csv(current_path + '~/Deepset_cohort1_min_hidden'+str(d_hidden)+'.csv')
