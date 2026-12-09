@@ -5,9 +5,9 @@ import os
 
 current_path = os.getcwd()
 
-pa_df = pd.read_csv(current_path + '~/cohort1_DiffWalk_exclude0last_dailyPA.csv')
-pa_df_cohort4 = pd.read_csv(current_path + '~/cohort1_DiffWalk_exclude0last_otherfeatures.csv')
-pa_min2_1 = pd.read_pickle(current_path + '~/min_lev_raw.pkl') # This should be downloaded from the NHANES website due to its file size. 
+pa_df = pd.read_csv(current_path + '~/data/cohort1_DiffWalk_exclude0last_dailyPA.csv')
+pa_df_cohort4 = pd.read_csv(current_path + '~/data/cohort1_DiffWalk_exclude0last_otherfeatures.csv')
+pa_min2_1 = pd.read_pickle(current_path + '~/data/min_lev_raw.pkl') # This should be downloaded from the NHANES website due to its file size. 
 
 pa_min2_std = pa_min2_1.copy()
 pa_min2_std.PAXMTSM = np.log(pa_min2_std.PAXMTSM)
